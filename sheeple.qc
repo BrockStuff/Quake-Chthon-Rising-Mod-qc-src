@@ -22,8 +22,7 @@ void() sheeple_overlap =
         self.touch = SUB_Null;
         if (r < 0.1)
         {
-            centerprint(other, "*Richard Nixon Noises*\n");
-            sound(self, CHAN_VOICE, "sheeple/nixon.wav", 0.5, ATTN_NONE);
+            centerprint(other, "They sit there, just doing something, best leave it be...\n");
         }
         else if (r < 0.4)
         {
